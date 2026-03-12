@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Orange Digital Center</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff6b00 0%, #ff8c00 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .hero-section {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #ff6b00 0%, #ff8c00 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 50px 40px;
+        }
+
+        .info-section {
+            margin-bottom: 40px;
+        }
+
+        .info-section h2 {
+            color: #ff6b00;
+            font-size: 28px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .info-section h2 i {
+            font-size: 32px;
+        }
+
+        .info-section p {
+            color: #333;
+            line-height: 1.8;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #fff5e6 0%, #ffe4cc 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 2px solid #ff6b00;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 107, 0, 0.3);
+        }
+
+        .feature-card i {
+            font-size: 50px;
+            color: #ff6b00;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            color: #ff6b00;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #ff6b00 0%, #ff8c00 100%);
+            padding: 40px;
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            border-radius: 15px;
+        }
+
+        .cta-section h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #ff6b00;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            background: #fff5e6;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #ff6b00;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .subtitle {
+                font-size: 16px;
+            }
+
+            .header {
+                padding: 40px 20px;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .logo {
+                font-size: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero-section">
+            <div class="header">
+                <div class="logo">🍊</div>
+                <h1>Welcome to Orange Digital Center</h1>
+                <p class="subtitle">Empowering Africa's Digital Future</p>
+            </div>
+
+            <div class="content">
+                <div class="info-section">
+                    <h2><i class="fas fa-lightbulb"></i> About Orange Digital Center</h2>
+                    <p>
+                        Orange Digital Center (ODC) is a unique ecosystem entirely dedicated to digital technology 
+                        and innovation in Africa and the Middle East. We provide free access to the latest digital 
+                        skills training, support for entrepreneurs, and investment opportunities for startups.
+                    </p>
+                    <p>
+                        Our mission is to empower young people and help them develop their digital skills, boost 
+                        their employability, and support entrepreneurship across the African continent.
+                    </p>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">17</div>
+                        <div class="stat-label">ODC Centers Across Africa</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Trained Individuals</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">Startups Supported</div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h2><i class="fas fa-rocket"></i> Our Four Pillars</h2>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Coding School</h3>
+                        <p>
+                            Free training programs in web development, mobile apps, data science, 
+                            and cybersecurity for beginners and advanced learners.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-briefcase"></i>
+                        <h3>FabLab Solidaire</h3>
+                        <p>
+                            Collaborative workspace equipped with digital fabrication tools, 
+                            3D printers, and resources for prototyping your innovative ideas.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Startup Accelerator</h3>
+                        <p>
+                            Support program for tech entrepreneurs with mentorship, funding, 
+                            and networking opportunities to scale your startup.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <h3>Investment Fund</h3>
+                        <p>
+                            Access to seed funding and venture capital for promising tech 
+                            startups through Orange Ventures Africa.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <h2>Ready to Start Your Digital Journey?</h2>
+                    <p>Join thousands of innovators and entrepreneurs transforming Africa's digital landscape</p>
+                    <a href="#" class="btn">Get Started Today</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
